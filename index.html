@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Formulario Vocaloid | Hatsune Miku 01</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-stage" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="floating-notes" aria-hidden="true">
+    <span class="note">♪</span>
+    <span class="note">♫</span>
+    <span class="note">♬</span>
+    <span class="note">♩</span>
+  </div>
+
+  <main class="miku-shell">
+    <!-- Columna visual Hatsune Miku -->
+    <section class="miku-showcase">
+      <div class="vocaloid-header">
+        <span class="badge-01">CV01 // MIKU</span>
+        <span class="status-pill">
+          <span class="status-dot"></span>
+          En línea
+        </span>
+      </div>
+
+      <div class="hero-frame">
+        <img src="assets/miku-hero.jpg" alt="Ilustración de Hatsune Miku con estética futurista en tonos turquesa y fucsia">
+        <div class="hero-caption">
+          <div>
+            <h2>Hatsune Miku</h2>
+            <span>Virtual Singer · 39 Sound Stage</span>
+          </div>
+          <div class="equalizer" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+      </div>
+
+      <p class="showcase-footer">
+        Comparte tus datos en el escenario digital de <strong>Hatsune Miku</strong>. Al enviar, la página receptora en PHP confirmará y guardará tu registro al instante.
+      </p>
+    </section>
+
+    <!-- Columna del formulario HTML -->
+    <section class="miku-form-panel">
+      <span class="panel-eyebrow">Registro Fan Club · HTML + PHP</span>
+      <h1 class="panel-title">Envía tu mensaje a Miku</h1>
+      <p class="panel-subtitle">Completa los campos del formulario y envíalos a la página receptora.</p>
+
+      <form action="recibir.php" method="POST" class="form-grid">
+        <div class="field-group">
+          <label for="nombre">Nombre completo <span class="req">*</span></label>
+          <input
+            type="text"
+            id="nombre"
+            name="nombre"
+            placeholder="Ej. Eduar Heredia"
+            required
+            maxlength="100"
+          >
+        </div>
+
+        <div class="field-group">
+          <label for="correo">Correo electrónico <span class="req">*</span></label>
+          <input
+            type="email"
+            id="correo"
+            name="correo"
+            placeholder="ejemplo@correo.com"
+            required
+            maxlength="120"
+          >
+        </div>
+
+        <div class="field-group">
+          <label for="cancion">Canción favorita de Hatsune Miku</label>
+          <select id="cancion" name="cancion">
+            <option value="World is Mine">World is Mine</option>
+            <option value="Senbonzakura">Senbonzakura</option>
+            <option value="Tell Your World">Tell Your World</option>
+            <option value="Melt">Melt</option>
+            <option value="Ghost Rule">Ghost Rule</option>
+            <option value="Rolling Girl">Rolling Girl</option>
+            <option value="Ievan Polkka">Ievan Polkka</option>
+            <option value="Otra canción">Otra canción</option>
+          </select>
+        </div>
+
+        <div class="field-group">
+          <label for="mensaje">Mensaje <span class="req">*</span></label>
+          <textarea
+            id="mensaje"
+            name="mensaje"
+            placeholder="Escribe aquí tu saludo o comentario para el concierto de Miku..."
+            required
+            maxlength="600"
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn-miku">
+          <span>Enviar datos</span>
+          <span aria-hidden="true">♪</span>
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    Hatsune Miku Theme · CV01 · HTML + PHP
+  </footer>
+</body>
+</html>
